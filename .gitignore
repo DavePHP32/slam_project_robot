@@ -1,0 +1,47 @@
+# ----------------------------
+# Python / Virtual env
+# ----------------------------
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+vslam_env/
+env/
+
+# ----------------------------
+# OS / Editors
+# ----------------------------
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ----------------------------
+# Logs / cache
+# ----------------------------
+*.log
+*.tmp
+
+# ----------------------------
+# Data / videos (souvent lourds)
+# ----------------------------
+data/
+*.mp4
+*.avi
+*.mkv
+
+# Si tu veux garder un fichier data/.gitkeep, commente la ligne data/ au dessus
+# et utilise plutôt:
+# data/*
+# !data/.gitkeep
